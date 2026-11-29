@@ -7,5 +7,6 @@
 - [LOE LUP8Aのガススプリング式アームへの換装](articles/loe-lup8a-gas-spring-conversion.md)
 - [WindowsのeGPU再接続は認識と実動作を分けて確認する](articles/egpu-reconnection-functional-check.md)
 - [ESCの始動不良は通信・電源・チャネル・設定読出しを分けて確認する](articles/esc-diagnostic-layer-separation.md)
+- [組込み機器のFlashバックアップと復元成功を分けて検証する](articles/firmware-backup-restore-verification.md)
 
 各記事では、本人による実機報告・測定結果・推測を区別し、未確認事項や適用範囲を記載します。
