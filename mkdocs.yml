@@ -1,0 +1,34 @@
+site_name: Technical Knowledge
+site_description: 実機検証と技術的な問題解決から得られた知見
+site_url: https://temesotejam.github.io/technical-knowledge-public/
+repo_url: https://github.com/temesotejam/technical-knowledge-public
+repo_name: temesotejam/technical-knowledge-public
+theme:
+  name: material
+  language: ja
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: ダークモード
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: ライトモード
+nav:
+  - ホーム: index.md
+  - 記事:
+      - LOE LUP8A アーム換装: articles/loe-lup8a-gas-spring-conversion.md
+plugins:
+  - search
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
