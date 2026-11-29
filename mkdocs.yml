@@ -26,6 +26,7 @@ nav:
   - 記事:
       - LOE LUP8A アーム換装: articles/loe-lup8a-gas-spring-conversion.md
       - eGPU再接続の実動作確認: articles/egpu-reconnection-functional-check.md
+      - ESC始動不良の切り分け: articles/esc-diagnostic-layer-separation.md
 plugins:
   - search
 markdown_extensions:
