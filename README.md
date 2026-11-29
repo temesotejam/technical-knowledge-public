@@ -5,5 +5,6 @@
 ## Articles
 
 - [LOE LUP8Aのガススプリング式アームへの換装](articles/loe-lup8a-gas-spring-conversion.md)
+- [WindowsのeGPU再接続は認識と実動作を分けて確認する](articles/egpu-reconnection-functional-check.md)
 
 記事では検証条件・未確認事項・適用範囲を明記します。
