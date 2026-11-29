@@ -1,16 +1,3 @@
----
-id: HW-20261129-001
-title: LOE LUP8Aのスタンドを同社製ガススプリング式アームへ換装した実例
-date: 2026-11-29
-verification: firsthand-user-report
-tags:
-  - LOE
-  - LUP8A
-  - モニターアーム
-  - ガススプリング
-  - 改造
----
-
 # LOE LUP8Aのスタンドを同社製ガススプリング式アームへ換装した実例
 
 ## 概要
