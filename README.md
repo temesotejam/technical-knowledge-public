@@ -9,5 +9,6 @@
 - [ESCの始動不良は通信・電源・チャネル・設定読出しを分けて確認する](articles/esc-diagnostic-layer-separation.md)
 - [組込み機器のFlashバックアップと復元成功を分けて検証する](articles/firmware-backup-restore-verification.md)
 - [PDFの互換性エラーは構造・検索性・受理を分けて検証する](articles/pdf-compatibility-and-content-verification.md)
+- [PCBのパッド検証は中心座標と銅箔外形を分けて確認する](articles/pcb-pad-center-vs-copper-outline.md)
 
 記事では検証条件・未確認事項・適用範囲を明記します。
