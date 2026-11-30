@@ -28,6 +28,7 @@ nav:
       - eGPU再接続の実動作確認: articles/egpu-reconnection-functional-check.md
       - ESC始動不良の切り分け: articles/esc-diagnostic-layer-separation.md
       - Flashバックアップと復元検証: articles/firmware-backup-restore-verification.md
+      - PDF互換性と文書品質の検証: articles/pdf-compatibility-and-content-verification.md
 plugins:
   - search
 markdown_extensions:
