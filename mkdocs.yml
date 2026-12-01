@@ -30,6 +30,7 @@ nav:
       - Flashバックアップと復元検証: articles/firmware-backup-restore-verification.md
       - PDF互換性と文書品質の検証: articles/pdf-compatibility-and-content-verification.md
       - PCBパッドの中心と銅箔外形: articles/pcb-pad-center-vs-copper-outline.md
+      - MATLAB・SimulinkのPico対応: articles/matlab-pico-support-and-realtime-boundaries.md
 plugins:
   - search
 markdown_extensions:
