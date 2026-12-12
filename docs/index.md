@@ -11,5 +11,6 @@
 - [PDFの互換性エラーは構造・検索性・受理を分けて検証する](articles/pdf-compatibility-and-content-verification.md)
 - [PCBのパッド検証は中心座標と銅箔外形を分けて確認する](articles/pcb-pad-center-vs-copper-outline.md)
 - [MATLAB・SimulinkのRaspberry Pi Pico対応とリアルタイム制御の区別](articles/matlab-pico-support-and-realtime-boundaries.md)
+- [3D座標変換の順序と独立検証：拡縮・回転・移動を分けて考える](articles/affine-transform-order-and-independent-verification.md)
 
 各記事では、本人による実機報告・測定結果・推測を区別し、未確認事項や適用範囲を記載します。
