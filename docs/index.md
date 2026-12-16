@@ -14,5 +14,6 @@
 - [3D座標変換の順序と独立検証：拡縮・回転・移動を分けて考える](articles/affine-transform-order-and-independent-verification.md)
 - [SVGの水平・垂直線はPlaywrightの可視性判定と描画を分けて検証する](articles/svg-line-playwright-visibility.md)
 - [fieldsetのdisabled属性とPlaywrightの子コントロール判定を分けて検証する](articles/fieldset-playwright-disabled-verification.md)
+- [G-codeプレビューでは位置不明の区間を勝手につながない](articles/gcode-opaque-position-preview.md)
 
 各記事では、本人による実機報告・測定結果・推測を区別し、未確認事項や適用範囲を記載します。
