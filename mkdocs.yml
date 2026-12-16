@@ -34,6 +34,7 @@ nav:
       - 3D座標変換の順序と独立検証: articles/affine-transform-order-and-independent-verification.md
       - SVG線の可視性判定と描画検証: articles/svg-line-playwright-visibility.md
       - fieldset属性と子コントロールの無効化: articles/fieldset-playwright-disabled-verification.md
+      - G-code不明位置のプレビュー: articles/gcode-opaque-position-preview.md
 plugins:
   - search
 markdown_extensions:
