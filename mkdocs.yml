@@ -33,6 +33,7 @@ nav:
       - MATLAB・SimulinkのPico対応: articles/matlab-pico-support-and-realtime-boundaries.md
       - 3D座標変換の順序と独立検証: articles/affine-transform-order-and-independent-verification.md
       - SVG線の可視性判定と描画検証: articles/svg-line-playwright-visibility.md
+      - fieldset属性と子コントロールの無効化: articles/fieldset-playwright-disabled-verification.md
 plugins:
   - search
 markdown_extensions:
