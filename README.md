@@ -12,5 +12,6 @@
 - [PCBのパッド検証は中心座標と銅箔外形を分けて確認する](articles/pcb-pad-center-vs-copper-outline.md)
 - [MATLAB・SimulinkのRaspberry Pi Pico対応とリアルタイム制御の区別](articles/matlab-pico-support-and-realtime-boundaries.md)
 - [3D座標変換の順序と独立検証：拡縮・回転・移動を分けて考える](articles/affine-transform-order-and-independent-verification.md)
+- [SVGの水平・垂直線はPlaywrightの可視性判定と描画を分けて検証する](articles/svg-line-playwright-visibility.md)
 
 記事では検証条件・未確認事項・適用範囲を明記します。
