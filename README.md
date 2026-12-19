@@ -15,5 +15,6 @@
 - [SVGの水平・垂直線はPlaywrightの可視性判定と描画を分けて検証する](articles/svg-line-playwright-visibility.md)
 - [fieldsetのdisabled属性とPlaywrightの子コントロール判定を分けて検証する](articles/fieldset-playwright-disabled-verification.md)
 - [G-codeプレビューでは位置不明の区間を勝手につながない](articles/gcode-opaque-position-preview.md)
+- [分類結果の順序を保ちながら繰り返し走査を一回にまとめる](articles/single-pass-bucket-classification.md)
 
 記事では検証条件・未確認事項・適用範囲を明記します。
