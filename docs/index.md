@@ -17,5 +17,6 @@
 - [G-codeプレビューでは位置不明の区間を勝手につながない](articles/gcode-opaque-position-preview.md)
 - [分類結果の順序を保ちながら繰り返し走査を一回にまとめる](articles/single-pass-bucket-classification.md)
 - [インスタンス描画の共有固定費とグループごとの損益分岐](articles/instancing-buffer-break-even.md)
+- [SPIKEカラーセンサーのRGB取得と独立LED制御は別の機能として確認する](articles/spike-color-sensor-led-rgb-mode-boundary.md)
 
 各記事では、本人による実機報告・測定結果・推測を区別し、未確認事項や適用範囲を記載します。
