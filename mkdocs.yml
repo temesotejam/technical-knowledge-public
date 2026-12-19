@@ -36,6 +36,7 @@ nav:
       - fieldset属性と子コントロールの無効化: articles/fieldset-playwright-disabled-verification.md
       - G-code不明位置のプレビュー: articles/gcode-opaque-position-preview.md
       - 分類結果の順序を保ちながら繰り返し走査を一回にまとめる: articles/single-pass-bucket-classification.md
+      - インスタンス描画の共有固定費とグループごとの損益分岐: articles/instancing-buffer-break-even.md
 plugins:
   - search
 markdown_extensions:
