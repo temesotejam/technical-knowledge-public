@@ -27,3 +27,9 @@ RGBの取得機能とLEDの制御機能が個別に存在しても、両者を�
 本稿は公開メーカー仕様の整理と理論上の考察であり、実機測定ではない。個別モードでの動作、低レベルAPIの例外、ファームウェア差、切替時間、有効なペア測定速度は未確認。別の方法で実現できる可能性を否定しない。
 
 関連：[LEGO Education SPIKE カラーセンサー 45605](https://education.lego.com/ja-jp/products/-spike-/45605/)（2026年12月20日確認）。
+
+## 低レベルAPIによるRGB取得例（外部報告）
+
+2023年10月31日の[Pybricks issue #1274](https://github.com/pybricks/support/issues/1274)では、標準の高水準HSV APIとは別に、汎用 `PUPDevice` を使って `RGB_I` モード（番号5）を読み、16ビット整数4値のうち先頭3値をRGBとして取得する例が報告されている。2025年12月31日の[Pybricks discussion #2525](https://github.com/orgs/pybricks/discussions/2525)でも汎用APIでRGBにアクセスできると説明されている（いずれも2026年12月20日確認）。
+
+これはRGB取得経路の存在に関する外部報告であり、ADCの未処理値であることや、LED消灯中の同一条件RGB取得、独立点滅との同時実行を実証したものではない。第4値の物理的意味も未確定。独立照明については[Pybricks Color Sensor文書](https://docs.pybricks.com/en/stable/pupdevices/colorsensor.html)が測定に応じた自動点消灯を説明している。実機での再現、モード切替時間、実効更新周期は未確認である。
