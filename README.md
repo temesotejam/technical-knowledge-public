@@ -18,5 +18,6 @@
 - [分類結果の順序を保ちながら繰り返し走査を一回にまとめる](articles/single-pass-bucket-classification.md)
 - [インスタンス描画の共有固定費とグループごとの損益分岐](articles/instancing-buffer-break-even.md)
 - [SPIKEカラーセンサーのRGB取得と独立LED制御は別の機能として確認する](articles/spike-color-sensor-led-rgb-mode-boundary.md)
+- [JavaScriptの列挙値は型と所有プロパティを別々に検査する](articles/javascript-enum-exact-string-validation.md)
 
 記事では検証条件・未確認事項・適用範囲を明記します。
