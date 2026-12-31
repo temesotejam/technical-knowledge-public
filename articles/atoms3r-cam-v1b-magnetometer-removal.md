@@ -16,3 +16,9 @@
 ## 根拠と限界
 
 [メーカー公式製品情報](https://docs.m5stack.com/en/core/AtomS3R-CAM) のProduct ComparisonとVersion Changeを確認した。上記は公開仕様と一般的な設計上の注意であり、実機比較や既存ファームウェアの動作検証は行っていない。
+
+## AI Chatbot KitのSKUにも注意
+
+公式ストアの変更履歴では、音声ベース付きのAtomS3R-CAM AI Chatbot Kit v1B（K147-CAM-V1B）は2026年12月18日発売で、同じくBMM150を削除している。単体のC126-CAM-V1BとはSKU・発売日が異なる。キットの実機互換性も未検証。
+
+[公式ストア：AI Chatbot Kit v1B](https://shop.m5stack.com/products/atoms3r-cam-ai-chatbot-kit-8mb-psram-v1b)（2026年12月31日確認）。
