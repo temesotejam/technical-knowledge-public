@@ -39,6 +39,7 @@ nav:
       - インスタンス描画の共有固定費とグループごとの損益分岐: articles/instancing-buffer-break-even.md
       - SPIKEカラーセンサーのRGBと独立LED制御: articles/spike-color-sensor-led-rgb-mode-boundary.md
       - JavaScriptの列挙値の厳密検査: articles/javascript-enum-exact-string-validation.md
+      - AtomS3R-CAM v1Bの地磁気センサー: articles/atoms3r-cam-v1b-magnetometer-removal.md
 plugins:
   - search
 markdown_extensions:
