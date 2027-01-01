@@ -20,5 +20,6 @@
 - [SPIKEカラーセンサーのRGB取得と独立LED制御は別の機能として確認する](articles/spike-color-sensor-led-rgb-mode-boundary.md)
 - [JavaScriptの列挙値は型と所有プロパティを別々に検査する](articles/javascript-enum-exact-string-validation.md)
 - [AtomS3R-CAM v1Bでは地磁気センサーが省略されている](articles/atoms3r-cam-v1b-magnetometer-removal.md)
+- [iiyama B2888UHSUとGB2888UHSUではPbP同時表示数が異なる](articles/iiyama-b2888uhsu-gb2888uhsu-pbp.md)
 
 各記事では、本人による実機報告・測定結果・推測を区別し、未確認事項や適用範囲を記載します。
